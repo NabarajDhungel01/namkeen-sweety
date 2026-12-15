@@ -1,0 +1,19 @@
+:root{--ink:#25222e;--soft:#5b5566;--paper:#fffaf1;--line:#eadfce;--teal:#0b756b;--red:#c9202e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif}
+a{color:var(--teal);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+header,main,footer{max-width:960px;margin:auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.name{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:20px}nav a,footer a{color:var(--soft)}nav a[aria-current]{color:var(--ink);font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:28px 0 56px}
+.hero img{width:100%;height:auto;border-radius:28px;display:block}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;margin:40px 0 10px}p{margin:0 0 14px}li{margin:6px 0}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.about{border-top:1px solid var(--line);padding-bottom:24px;max-width:68ch}
+.doc{max-width:68ch;margin-left:auto;margin-right:auto;padding-bottom:40px}.doc h1{font-size:clamp(32px,5vw,44px);margin-top:20px}
+.date{color:var(--soft)}footer{border-top:1px solid var(--line);padding-top:22px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--soft);font-size:15px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:28px;padding-top:8px}.hero img{max-width:420px}}
